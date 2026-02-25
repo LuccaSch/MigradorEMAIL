@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../../MigracionesLib/MigradorEml.csproj">
+    <Build Solution="Release|*" Project="false" />
+  </Project>
+  <Project Path="../MigradorEMLInstaller/MigradorEMLInstaller.vdproj" Type="Installer">
+    <Build />
+  </Project>
+  <Project Path="MigradorEMLApp.csproj" Id="69e05350-7513-4dc2-8a1d-f3dd68fa335c" />
+</Solution>

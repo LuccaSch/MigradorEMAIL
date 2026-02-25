@@ -1,0 +1,73 @@
+# =========================
+# Build results (.NET)
+# =========================
+bin/
+obj/
+Debug/
+Release/
+publish/
+
+# =========================
+# Visual Studio / Rider
+# =========================
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# VS Code
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# =========================
+# NuGet
+# =========================
+packages/
+*.nupkg
+*.snupkg
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+
+# =========================
+# Instaladores / Binarios pesados
+# =========================
+Instaladores/
+*.exe
+*.msi
+*.zip
+*.rar
+
+# =========================
+# Carpetas de datos locales
+# =========================
+input/
+Resultados/
+
+# =========================
+# Archivos temporales
+# =========================
+*.tmp
+*.cache
+*.bak
